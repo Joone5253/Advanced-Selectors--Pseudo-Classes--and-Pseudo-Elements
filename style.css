@@ -1,0 +1,61 @@
+body {
+    font-family: 'Arial, sans-serif, tahoma';
+    background-color: #0D1117;
+    color: #C9D1D9;
+}
+
+
+h1 {
+    color: #5DA2F2;
+}
+
+
+/* Attribute selector */
+
+a{
+    color: #8B949E;
+    text-decoration: none;
+}
+
+a:hover {
+    color:#D24356;
+}
+
+/* child selector */
+
+ul>li {
+    font-weight: bold;
+}
+
+/* Sibling Selector */
+h1+p {
+    background-color: #161B22;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* :hover Pseudo-class */
+ul li:hover {
+    color: #109fcf;
+}
+
+/* :nth-child(n) Pseudo-class */
+ul li:nth-child(3) {
+    background-color: #2c4e29;
+}
+
+/* ::before Pseudo-element */
+ul li::before {
+    content: " 🚀 ";
+}
+
+/* ::after Pseudo-element */
+a::after {
+    content: " 🛰️ ";
+}
+
+/* ::first-letter Pseudo-element */
+p::first-letter {
+    font-size: 200%;
+    color: #E66E65;
+}
